@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Portal",
+  "description": "Next-generation neural architecture and fluid intelligence dashboard, styled with a premium frosted glass design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
